@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoamingRaj | Low-Cost Travel & Visa Planner</title>
+    <meta name="description" content="Plan cost-effective trips and manage visa requirements seamlessly tailored for Indian travelers.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons for modern iconography -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div id="app">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="ph-fill ph-paper-plane-tilt"></i>
+                    <span>RoamingRaj</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#destinations" class="active">Destinations</a>
+                    <a href="#calendar">When To Go</a>
+                    <a href="#visa">Visa Assistant</a>
+
+                    <a href="#budget">Budget Tracker</a>
+                </div>
+                <div class="nav-actions">
+
+                    <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                        <i class="ph-fill ph-sun"></i>
+                    </button>
+                    <!-- Login Dropdown -->
+                    <div class="login-wrapper">
+                        <button class="nav-login-btn" id="nav-login-btn">
+                            <i class="ph ph-user"></i>
+                            <span>Login</span>
+                        </button>
+                        <div class="login-dropdown" id="login-dropdown">
+                            <div class="dropdown-header">Welcome Bro</div>
+                            <div class="social-row">
+                                <button class="social-icon btn-ig" title="Login with Instagram">
+                                    <i class="ph-fill ph-instagram-logo"></i>
+                                </button>
+                                <button class="social-icon btn-fb" title="Login with Facebook">
+                                    <i class="ph-fill ph-facebook-logo"></i>
+                                </button>
+                                <button class="social-icon btn-x" title="Login with X">
+                                    <i class="ph-fill ph-x-logo"></i>
+                                </button>
+                                <button class="social-icon btn-snap" title="Login with Snapchat">
+                                    <i class="ph-fill ph-snapchat-logo"></i>
+                                </button>
+                            </div>
+                            <div class="drop-divider">or use email</div>
+                            <div class="drop-form">
+                                <input type="email" placeholder="Email address" class="drop-input">
+                                <button class="primary-btn w-full btn-sm">Login</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-content">
+                    <h1>No Agent Needed<br><span class="highlight-gradient">Apply your own Visa</span></h1>
+                    <p style="font-style: italic;">"Jobs fill your pocket, but adventures fill your soul." Stop waiting for the perfect time—manage your own visas, ignore the expensive agents, and start ticking off your bucket list today.</p>
+                    
+                    <div class="hero-actions">
+                        <div class="search-bar">
+                            <i class="ph ph-map-pin"></i>
+                            <input type="text" placeholder="Where to next? (e.g., Bali, Vietnam)">
+                            <button class="search-btn">
+                                <i class="ph ph-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <h3><i class="ph-fill ph-wallet"></i> Under ₹25k</h3>
+                            <span>Avg Trip Cost</span>
+                        </div>
+                        <div class="stat-item">
+                            <h3><i class="ph-fill ph-passport"></i> 50+</h3>
+                            <span>Visa-Free/E-Visa Countries</span>
+                        </div>
+                        <div class="stat-item">
+                            <h3><i class="ph-fill ph-users"></i> 10k+</h3>
+                            <span>Bros Travelled</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="glass-card main-flight-card instagram-promo-card" style="display: flex; align-items: center; justify-content: center; flex-direction: column; padding: 2.5rem 2rem;">
+                        <i class="ph-fill ph-instagram-logo" style="font-size: 3.5rem; color: #E1306C; margin-bottom: 12px; filter: drop-shadow(0 4px 12px rgba(225, 48, 108, 0.4));"></i>
+                        <h4 style="font-size: 1.6rem; margin-bottom: 8px;">@imrajm30</h4>
+                        <p style="color: var(--text-secondary); text-align: center; margin-bottom: 24px; font-size: 0.95rem;">Join 150k+ Indian bros discovering epic travel hacks.</p>
+                        <a href="https://instagram.com/imrajm30" target="_blank" class="primary-btn glow-effect" style="width: 100%; text-align: center; padding: 12px; color: #fff; background: var(--primary); text-decoration: none; border-radius: 12px;">Follow for Updates</a>
+                    </div>
+
+
+                    
+
+                </div>
+            </section>
+
+            <!-- Founder's Visited Countries Ticker -->
+            <section class="visited-countries">
+                <div class="ticker-wrapper">
+                    <div class="ticker-label">
+                        <i class="ph-fill ph-globe-hemisphere-east"></i>
+                        <span>Places I've Conquered:</span>
+                    </div>
+                                        <div class="ticker-track">
+                        <!-- Duplicated for seamless scrolling loop -->
+                        <div class="ticker-content">
+                            <span class="ticker-item">UAE</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Singapore</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Malaysia</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Thailand</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Nepal</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Vietnam</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Indonesia</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Japan</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">South Korea</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Taiwan</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">China</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Russia</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Georgia</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Kazakhstan</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Philippines</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Macau</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Hong Kong</span>
+                            <span class="dot">•</span>
+                        </div>
+                        <div class="ticker-content">
+                            <span class="ticker-item">UAE</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Singapore</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Malaysia</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Thailand</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Nepal</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Vietnam</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Indonesia</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Japan</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">South Korea</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Taiwan</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">China</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Russia</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Georgia</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Kazakhstan</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Philippines</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Macau</span>
+                            <span class="dot">•</span>
+                            <span class="ticker-item">Hong Kong</span>
+                            <span class="dot">•</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Top Budget Destinations -->
+            <section id="destinations" class="section">
+                <div class="section-header">
+                    <h2>Top Budget Picks for Indians</h2>
+                    <p>Max vibe, minimum spend. Countries offering easy e-visa or visa-on-arrival for Indian passports.</p>
+                </div>
+                
+                <div class="grid cards-grid">
+
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Vietnam">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Vietnam">Vietnam</h3>
+                                        <div class="est-cost">Est. ₹25K - 5 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-moon"></i> Night Markets</span>
+                                <span><i class="ph ph-ship"></i> Cruises</span>
+                                <span><i class="ph ph-house"></i> Hostels</span>
+                                <span><i class="ph-fill ph-fork-knife"></i> Pho, Banh Mi</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa</li><li>Passport (6 months)</li><li>Return flight ticket</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-on-arrival">Visa On Arrival</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Bali">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Bali">Bali</h3>
+                                        <div class="est-cost">Est. ₹35K - 6 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-beach-ball"></i> Beach Clubs</span>
+                                <span><i class="ph ph-waves"></i> Surfing</span>
+                                <span><i class="ph ph-leaf"></i> Rice Terraces</span>
+                                <span><i class="ph-fill ph-fork-knife"></i> Nasi Goreng, Satay</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>VoA (apply online)</li><li>Customs declaration</li><li>Return ticket</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-on-arrival">Visa On Arrival</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Thailand">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Thailand">Thailand</h3>
+                                        <div class="est-cost">Est. ₹20K - 4 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-music-notes"></i> Party Streets</span>
+                                <span><i class="ph ph-hamburger"></i> Street Food</span>
+                                <span><i class="ph ph-mountains"></i> Island Hopping</span>
+                                <span><i class="ph ph-check-circle"></i> Pad Thai, Som Tum</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>VoA or E-Visa</li><li>Passport</li><li>Funds proof</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1546708973-b339540b5162?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Sri Lanka">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Sri Lanka">Sri Lanka</h3>
+                                        <div class="est-cost">Est. ₹15K - 5 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-train"></i> Train Rides</span>
+                                <span><i class="ph ph-waves"></i> Surfing</span>
+                                <span><i class="ph ph-mountains"></i> Mountains</span>
+                                <span><i class="ph ph-check-circle"></i> Kottu Roti, Hoppers</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>e-Visa (ETA)</li><li>Passport</li><li>Return flight</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Malaysia">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Malaysia">Malaysia</h3>
+                                        <div class="est-cost">Est. ₹30K - 5 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> City Skyline</span>
+                                <span><i class="ph ph-check-circle"></i> Rainforests</span>
+                                <span><i class="ph ph-castle"></i> Batu Caves</span>
+                                <span><i class="ph ph-check-circle"></i> Nasi Lemak, Satay</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>eNTRI / e-Visa</li><li>Passport</li><li>Return ticket</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Almaty_city_skyline.jpg/960px-Almaty_city_skyline.jpg');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Almaty_city_skyline.jpg/960px-Almaty_city_skyline.jpg" class="name-avatar" alt="Kazakhstan">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Kazakhstan">Kazakhstan</h3>
+                                        <div class="est-cost">Est. ₹40K - 5 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Canyons</span>
+                                <span><i class="ph ph-check-circle"></i> Lakes</span>
+                                <span><i class="ph ph-check-circle"></i> Futuristic Cities</span>
+                                <span><i class="ph ph-check-circle"></i> Beshbarmak</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa</li><li>Passport</li><li>Funds proof</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Philippines">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Philippines">Philippines</h3>
+                                        <div class="est-cost">Est. ₹45K - 6 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Pristine Beaches</span>
+                                <span><i class="ph ph-check-circle"></i> Diving</span>
+                                <span><i class="ph ph-check-circle"></i> Cebu Canyoning</span>
+                                <span><i class="ph ph-check-circle"></i> Adobo</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa</li><li>Passport</li><li>Return ticket</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1565967511849-76a60a516170?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1565967511849-76a60a516170?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Singapore">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Singapore">Singapore</h3>
+                                        <div class="est-cost">Est. ₹50K - 4 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Modern Architecture</span>
+                                <span><i class="ph ph-check-circle"></i> Hawker Food</span>
+                                <span><i class="ph ph-check-circle"></i> Gardens</span>
+                                <span><i class="ph ph-check-circle"></i> Chilli Crab</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa</li><li>Passport</li><li>Accommodation</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1504457047772-27faf1c00561?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-on-arrival">Visa On Arrival</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1504457047772-27faf1c00561?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Cambodia">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Cambodia">Cambodia</h3>
+                                        <div class="est-cost">Est. ₹15K - 4 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Ancient Temples</span>
+                                <span><i class="ph ph-book"></i> History</span>
+                                <span><i class="ph ph-check-circle"></i> Pub Street</span>
+                                <span><i class="ph ph-check-circle"></i> Amok</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>VoA or E-Visa</li><li>Passport</li><li>Photos</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1540611025311-01df3cef54b5?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-on-arrival">Visa On Arrival</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1540611025311-01df3cef54b5?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Laos">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Laos">Laos</h3>
+                                        <div class="est-cost">Est. ₹12K - 4 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Hand-woven Silk</span>
+                                <span><i class="ph ph-waves"></i> Kuang Si Falls</span>
+                                <span><i class="ph ph-moon"></i> Night Markets</span>
+                                <span><i class="ph ph-hamburger"></i> Sticky Rice</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>VoA or E-Visa</li><li>Passport</li><li>Photos</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bagan%2C_Burma.jpg/960px-Bagan%2C_Burma.jpg');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Bagan%2C_Burma.jpg/960px-Bagan%2C_Burma.jpg" class="name-avatar" alt="Myanmar">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Myanmar">Myanmar</h3>
+                                        <div class="est-cost">Est. ₹18K - 4 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Bagan Temples</span>
+                                <span><i class="ph ph-check-circle"></i> Inle Lake</span>
+                                <span><i class="ph ph-check-circle"></i> Pagodas</span>
+                                <span><i class="ph ph-check-circle"></i> Mohinga</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa</li><li>Passport</li><li>Photos</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg/960px-Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg/960px-Brunei_Fireworks_%26_Drone_Light_Show_2024_12.jpg" class="name-avatar" alt="Brunei">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Brunei">Brunei</h3>
+                                        <div class="est-cost">Est. ₹30K - 3 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Water Village</span>
+                                <span><i class="ph ph-check-circle"></i> Mosques</span>
+                                <span><i class="ph ph-check-circle"></i> Luxury</span>
+                                <span><i class="ph ph-check-circle"></i> Ambuyat</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa</li><li>Passport</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Dubai">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Dubai">Dubai</h3>
+                                        <div class="est-cost">Est. ₹40K - 5 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Deserts</span>
+                                <span><i class="ph ph-check-circle"></i> Malls</span>
+                                <span><i class="ph ph-check-circle"></i> Beaches</span>
+                                <span><i class="ph ph-check-circle"></i> Shawarma, Hummus</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa</li><li>Passport</li><li>Photo</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-free">Visa Free</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Nepal">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Nepal">Nepal</h3>
+                                        <div class="est-cost">Est. ₹10K - 5 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Trekking</span>
+                                <span><i class="ph ph-check-circle"></i> Himalayas</span>
+                                <span><i class="ph ph-castle"></i> Temples</span>
+                                <span><i class="ph ph-check-circle"></i> Momo, Dal Bhat</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>Voter ID or Passport</li><li>Photo</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Japan">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Japan">Japan</h3>
+                                        <div class="est-cost">Est. ₹80K - 7 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Modern Tech</span>
+                                <span><i class="ph ph-check-circle"></i> Tradition</span>
+                                <span><i class="ph ph-check-circle"></i> Anime culture</span>
+                                <span><i class="ph ph-check-circle"></i> Sushi, Ramen</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visas/Sticker</li><li>ITR (Form 16)</li><li>Bank Statement</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/960px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg" class="name-avatar" alt="South Korea">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="South Korea">South Korea</h3>
+                                        <div class="est-cost">Est. ₹70K - 7 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> K-Culture</span>
+                                <span><i class="ph ph-check-circle"></i> Tech</span>
+                                <span><i class="ph ph-check-circle"></i> Palaces</span>
+                                <span><i class="ph ph-check-circle"></i> Korean BBQ</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa/Sticker</li><li>ITR</li><li>Bank Statement</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Jiufen_Amei_Tea_House_08.23.jpg/960px-Jiufen_Amei_Tea_House_08.23.jpg');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Jiufen_Amei_Tea_House_08.23.jpg/960px-Jiufen_Amei_Tea_House_08.23.jpg" class="name-avatar" alt="Taiwan">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Taiwan">Taiwan</h3>
+                                        <div class="est-cost">Est. ₹60K - 5 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-moon"></i> Night Markets</span>
+                                <span><i class="ph ph-mountains"></i> Mountains</span>
+                                <span><i class="ph ph-check-circle"></i> Boba Tea</span>
+                                <span><i class="ph ph-check-circle"></i> Beef Noodle</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa (Travel Auth card)</li><li>Passport</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="China">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="China">China</h3>
+                                        <div class="est-cost">Est. ₹60K - 6 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Great Wall</span>
+                                <span><i class="ph ph-check-circle"></i> Modern Cities</span>
+                                <span><i class="ph ph-check-circle"></i> Culture</span>
+                                <span><i class="ph ph-check-circle"></i> Dumplings</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa</li><li>Passport</li><li>Photo</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://images.unsplash.com/photo-1512495039889-52a3b799c9bc?auto=format&fit=crop&q=80&w=800');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://images.unsplash.com/photo-1512495039889-52a3b799c9bc?auto=format&fit=crop&q=80&w=800" class="name-avatar" alt="Russia">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Russia">Russia</h3>
+                                        <div class="est-cost">Est. ₹50K - 7 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-book"></i> History</span>
+                                <span><i class="ph ph-check-circle"></i> Architecture</span>
+                                <span><i class="ph ph-check-circle"></i> Culture</span>
+                                <span><i class="ph ph-check-circle"></i> Borscht</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa</li><li>Passport</li><li>Insurance</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Gergeti_Trinity_Church_09.23.jpg/960px-Gergeti_Trinity_Church_09.23.jpg');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Gergeti_Trinity_Church_09.23.jpg/960px-Gergeti_Trinity_Church_09.23.jpg" class="name-avatar" alt="Georgia">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Georgia">Georgia</h3>
+                                        <div class="est-cost">Est. ₹45K - 6 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Wine</span>
+                                <span><i class="ph ph-mountains"></i> Mountains</span>
+                                <span><i class="ph ph-check-circle"></i> Old Towns</span>
+                                <span><i class="ph ph-check-circle"></i> Khachapuri</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa</li><li>Passport</li><li>Insurance</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Flag_of_Macau.svg/960px-Flag_of_Macau.svg.png');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Flag_of_Macau.svg/960px-Flag_of_Macau.svg.png" class="name-avatar" alt="Macau">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Macau">Macau</h3>
+                                        <div class="est-cost">Est. ₹50K - 3 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-check-circle"></i> Casinos</span>
+                                <span><i class="ph ph-check-circle"></i> Europe vibes</span>
+                                <span><i class="ph ph-check-circle"></i> Food</span>
+                                <span><i class="ph ph-check-circle"></i> Egg Tarts</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>E-Visa</li><li>Passport</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="destination-card">
+                        <div class="card-img" style="background-image: linear-gradient(to top, rgba(10, 10, 15, 0.9), transparent), url('https://upload.wikimedia.org/wikipedia/commons/8/8c/Victoria_Peak_Hong_Kong.jpg');">
+                            <div class="card-overlay">
+                                <div class="badge visa-easy">Visa Easy</div>
+                                <div class="dest-title-row">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Victoria_Peak_Hong_Kong.jpg" class="name-avatar" alt="Hong Kong">
+                                    <div class="dest-details-col">
+                                        <h3 data-destination="Hong Kong">Hong Kong</h3>
+                                        <div class="est-cost">Est. ₹45K - 4 Days</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="features">
+                                <span><i class="ph ph-buildings"></i> Skyline</span>
+                                <span><i class="ph ph-check-circle"></i> Dim Sum</span>
+                                <span><i class="ph ph-check-circle"></i> Victoria Peak</span>
+                                <span><i class="ph ph-check-circle"></i> Wonton</span>
+                            </div>
+                            <details class="visa-details"><summary><i class="ph ph-list-checks"></i> Required Documents</summary><ul><li>PAR (Pre-arrival Reg)</li><li>Passport</li></ul></details>
+                            <div class="itinerary-action-row">
+                                <div class="days-input-wrap">
+                                    <i class="ph ph-calendar-blank"></i>
+                                    <input type="number" class="days-input" min="1" max="30" value="5" placeholder="Days">
+                                    <span>days</span>
+                                </div>
+                                <button class="get-itinerary-btn">
+                                    <i class="ph ph-magic-wand"></i> Get Itinerary
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+
+            </section>
+
+            <!-- Travel Seasons Calendar -->
+            <section id="calendar" class="section">
+                <div class="section-header">
+                    <h2>The Ultimate Travel Calendar</h2>
+                    <p>Stop guessing when to go. Here is the perfect season-by-season breakdown for the destinations we feature.</p>
+                </div>
+                
+                <div class="calendar-grid">
+                    <!-- Winter -->
+                    <div class="season-card">
+                        <div class="season-header">
+                            <i class="ph-fill ph-snowflake"></i>
+                            <h3>Winter / Dry</h3>
+                            <span class="months">Nov - Feb</span>
+                        </div>
+                        <ul class="country-list">
+                            <li><span class="flag">🇻🇳</span> Vietnam</li>
+                            <li><span class="flag">🇹🇭</span> Thailand</li>
+                            <li><span class="flag">🇰🇭</span> Cambodia</li>
+                            <li><span class="flag">🇵🇭</span> Philippines</li>
+                            <li><span class="flag">🇦🇪</span> UAE</li>
+                            <li><span class="flag">🇱🇰</span> Sri Lanka</li>
+                            <li><span class="flag">🇲🇲</span> Myanmar</li>
+                        </ul>
+                    </div>
+
+                    <!-- Spring -->
+                    <div class="season-card">
+                        <div class="season-header">
+                            <i class="ph-fill ph-flower-lotus"></i>
+                            <h3>Spring / Bloom</h3>
+                            <span class="months">Mar - May</span>
+                        </div>
+                        <ul class="country-list">
+                            <li><span class="flag">🇯🇵</span> Japan</li>
+                            <li><span class="flag">🇰🇷</span> South Korea</li>
+                            <li><span class="flag">🇹🇼</span> Taiwan</li>
+                            <li><span class="flag">🇳🇵</span> Nepal</li>
+                            <li><span class="flag">🇲🇾</span> Malaysia</li>
+                        </ul>
+                    </div>
+
+                    <!-- Summer -->
+                    <div class="season-card">
+                        <div class="season-header">
+                            <i class="ph-fill ph-sun"></i>
+                            <h3>Summer / Peak</h3>
+                            <span class="months">Jun - Aug</span>
+                        </div>
+                        <ul class="country-list">
+                            <li><span class="flag">🇮🇩</span> Bali (Indonesia)</li>
+                            <li><span class="flag">🇰🇿</span> Kazakhstan</li>
+                            <li><span class="flag">🇬🇪</span> Georgia</li>
+                            <li><span class="flag">🇷🇺</span> Russia</li>
+                        </ul>
+                    </div>
+
+                    <!-- Autumn -->
+                    <div class="season-card">
+                        <div class="season-header">
+                            <i class="ph-fill ph-leaf"></i>
+                            <h3>Autumn / Shoulder</h3>
+                            <span class="months">Sep - Oct</span>
+                        </div>
+                        <ul class="country-list">
+                            <li><span class="flag">🇨🇳</span> China</li>
+                            <li><span class="flag">🇸🇬</span> Singapore</li>
+                            <li><span class="flag">🇲🇴</span> Macau</li>
+                            <li><span class="flag">🇭🇰</span> Hong Kong</li>
+                            <li><span class="flag">🇱🇦</span> Laos</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- App Features Split Section -->
+            <section id="visa" class="feature-split-section">
+                <div class="split-content">
+                    <div class="icon-box">
+                        <i class="ph ph-file-text"></i>
+                    </div>
+                    <h2>No More Visa Headaches</h2>
+                    <p>Stop Googling "does this country need a visa for Indians". We give you straightforward, actionable visa guides.</p>
+                    <ul class="feature-list">
+                        <li><i class="ph-fill ph-check-circle"></i> Exact document checklists</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Hidden fee warnings</li>
+                        <li><i class="ph-fill ph-check-circle"></i> Step-by-step application flows</li>
+                    </ul>
+                    <button class="primary-btn mt-20">Check Visa Eligibility</button>
+                </div>
+                <div class="split-visual">
+                    <div class="glass-ui-mockup">
+                        <div class="mockup-header">
+                            <div class="dots"><span></span><span></span><span></span></div>
+                            <div class="mockup-title">Visa Requirements</div>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="visa-status-bar text-green">
+                                <i class="ph-fill ph-check-circle"></i> Eligible for E-Visa
+                            </div>
+                            <div class="doc-list">
+                                <div class="doc-item done">
+                                    <i class="ph ph-passport"></i>
+                                    <div>
+                                        <strong>Passport</strong>
+                                        <span>Valid for 6 months</span>
+                                    </div>
+                                    <i class="ph-fill ph-check"></i>
+                                </div>
+                                <div class="doc-item pending">
+                                    <i class="ph ph-image"></i>
+                                    <div>
+                                        <strong>Passport Photo</strong>
+                                        <span>4x6cm, white background</span>
+                                    </div>
+                                    <button class="upload-btn">Upload</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+        </main>
+
+            <!-- Travel Finance / Budget Section -->
+            <section id="budget" class="finance-section">
+                <div class="finance-container">
+                    <div class="section-header-center">
+                        <div class="badge">Travel Finance</div>
+                        <h2>Top Cards for Globetrotters</h2>
+                        <p>Save up to 5% on every international transaction with these top-rated zero forex markup cards.</p>
+                    </div>
+                    
+                    <div class="card-grid-finance">
+                        <!-- Card 1: Scapia -->
+                        <div class="forex-card card-scapia">
+                            <div class="card-top" style="background-image: url('https://images.hindustantimes.com/img/2023/06/21/550x309/Federal_Bank_Scapia_Credit_Card_1687332569766_1687332570054.png'); background-size: cover;">
+                                <div class="chip"></div>
+                                <div class="card-type">Credit Card</div>
+                            </div>
+                            <div class="card-info">
+                                <h3>Scapia</h3>
+                                <div class="bank-name">Federal Bank</div>
+                                <div class="benefit">
+                                    <i class="ph-fill ph-check-circle"></i>
+                                    <span>Zero Forex Markup • Unlimited Lounge Access</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2: Uni -->
+                        <div class="forex-card card-uni">
+                            <div class="card-top" style="background-image: url('https://economictimes.indiatimes.com/thumb/msid-104443916,width-1200,height-900,resizemode-4,imgsize-23632/uni-nxwave-credit-card.jpg'); background-size: cover;">
+                                <div class="chip"></div>
+                                <div class="card-type">Credit Card</div>
+                            </div>
+                            <div class="card-info">
+                                <h3>Uni Card</h3>
+                                <div class="bank-name">Bank of Baroda</div>
+                                <div class="benefit">
+                                    <i class="ph-fill ph-check-circle"></i>
+                                    <span>1% Cashback on all international spends</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3: ixigo -->
+                        <div class="forex-card card-ixigo">
+                            <div class="card-top" style="background-image: url('https://www.ixigo.com/offers/wp-content/uploads/2023/10/ixigo_au_card.png'); background-size: cover;">
+                                <div class="chip"></div>
+                                <div class="card-type">Credit Card</div>
+                            </div>
+                            <div class="card-info">
+                                <h3>ixigo Credit Card</h3>
+                                <div class="bank-name">AU Finance Bank</div>
+                                <div class="benefit">
+                                    <i class="ph-fill ph-check-circle"></i>
+                                    <span>Zero Forex Markup • Best for Flight Bookings</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4: Niyo -->
+                        <div class="forex-card card-niyo">
+                            <div class="card-top" style="background-image: url('https://goniyo.com/wp-content/uploads/2022/10/Niyo-Global-by-SBM-1.png'); background-size: cover;">
+                                <div class="chip"></div>
+                                <div class="card-type">Debit Card</div>
+                            </div>
+                            <div class="card-info">
+                                <h3>Niyo Global</h3>
+                                <div class="bank-name">SBM Bank</div>
+                                <div class="benefit">
+                                    <i class="ph-fill ph-check-circle"></i>
+                                    <span>Zero Forex Markup on ATM withdrawals</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="ph-fill ph-paper-plane-tilt"></i>
+                        <span>RoamingRaj</span>
+                    </div>
+                    <p>Designed aggressively for the modern Indian traveler to see the world without breaking the bank.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Explore</h4>
+                        <a href="https://instagram.com/imrajm30" target="_blank"><i class="ph-fill ph-instagram-logo"></i> @imrajm30</a>
+                        <a href="#">Visa Free Countries</a>
+                        <a href="#">Group Travel Deals</a>
+                    </div>
+                    <div class="link-group">
+                        <h4>Resources</h4>
+                        <a href="#">Visa Guides</a>
+                        <a href="#">Budget Calculators</a>
+                        <a href="#">Packing Lists</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RoamingRaj. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Itinerary Modal -->
+    <div id="itinerary-modal" class="itin-modal-overlay" aria-hidden="true">
+        <div class="itin-modal">
+            <div class="itin-modal-header">
+                <div>
+                    <div class="itin-modal-flag" id="itin-flag">🗺️</div>
+                    <h2 id="itin-title">Your Itinerary</h2>
+                    <p id="itin-subtitle">Day-by-day plan</p>
+                </div>
+                <button class="itin-close-btn" id="itin-close" aria-label="Close">
+                    <i class="ph ph-x"></i>
+                </button>
+            </div>
+            <div class="itin-modal-body" id="itin-body">
+                <!-- JS fills this dynamically -->
+            </div>
+            <div class="itin-modal-footer">
+                <button class="primary-btn" onclick="window.print()"><i class="ph ph-printer"></i> Print Plan</button>
+                <button class="secondary-btn" id="itin-close-footer">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
